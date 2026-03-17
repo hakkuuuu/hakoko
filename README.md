@@ -1,36 +1,119 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Hakoko - Modern E-Commerce Platform
+
+Welcome to **Hakoko**, an e-commerce platform built with modern web technologies. Hakoko provides a complete shopping experience with features like add-to-cart functionality, secure checkout, and AI-powered enhancements powered by an intelligent agent kit.
+
+## Overview
+
+Hakoko is a full-stack e-commerce platform designed to provide merchants with a robust, scalable, and user-friendly solution for selling products online. It combines a powerful frontend with a headless CMS backend, integrated payment processing, and advanced AI capabilities for enhanced user experiences.
+
+## Key Features
+
+- **Shopping Cart Management** - Seamless add-to-cart and cart management
+- **Secure Checkout** - Integrated Stripe payment processing
+- **Authentication** - Clerk Auth integration with Agent KIT support
+- **AI Integration** - Vercel AI powered features through Getway API
+- **Modern UI/UX** - Beautiful, responsive interface with Shadcn components
+- **Fully Customizable** - Tailored admin and studio capabilities
+- **Webhooks** - Real-time event handling and integrations
+- **Headless CMS** - Sanity backend for flexible content management
+
+## Tech Stack
+
+### Frontend & Framework
+
+- **Next.js 16** - React framework for production
+- **React 19** - Modern UI library
+- **TypeScript** - Type-safe development
+- **TailwindCSS** - Utility-first CSS framework
+- **Shadcn** - UI components
+
+### Backend & Data
+
+- **Sanity** - Headless CMS backend
+- **App SDK** - Custom Admin and Studio backend
+- **Webhooks** - Event-driven architecture
+
+### Features & Services
+
+- **Stripe** - Payment processing and checkout
+- **Clerk Auth** - Authentication with Agent KIT
+- **Vercel AI** - AI capabilities via Getway API key
+- **Zustand** - Lightweight state management
+
+### Development Tools
+
+- **Biome** - Code quality and formatting
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js 18+
+- npm or yarn package manager
+- Sanity account
+- Stripe account
+- Clerk account
+
+### Installation
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# Clone the repository
+git clone <repository-url>
+
+# Navigate to the project directory
+cd hakoko
+
+# Install dependencies
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Configuration
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. Create environment variables file `.env.local`:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+NEXT_PUBLIC_SANITY_PROJECT_ID=your_project_id
+NEXT_PUBLIC_SANITY_DATASET=production
+STRIPE_PUBLIC_KEY=your_stripe_key
+STRIPE_SECRET_KEY=your_stripe_secret
+CLERK_PUBLISHABLE_KEY=your_clerk_key
+CLERK_SECRET_KEY=your_clerk_secret
+VERCEL_AI_API_KEY=your_api_key
+```
 
-## Learn More
+### Running the Project
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+# Development
+npm run dev
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# Production build
+npm run build
+npm start
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+# Code quality check
+npm run lint
+```
 
-## Deploy on Vercel
+## Project Structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```
+hakoko/
+├── app/              # Next.js app directory
+│   ├── layout.tsx    # Root layout
+│   ├── page.tsx      # Home page
+│   └── globals.css   # Global styles
+├── public/           # Static assets
+├── package.json      # Dependencies
+├── next.config.ts    # Next.js configuration
+├── tsconfig.json     # TypeScript configuration
+└── biome.json        # Code styling configuration
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+## License
+
+This project is private and proprietary.
