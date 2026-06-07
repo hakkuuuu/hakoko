@@ -1,9 +1,11 @@
 import { type SchemaTypeDefinition } from 'sanity';
+import { UserIcon } from '@sanity/icons';
 
 export const customer: SchemaTypeDefinition = {
   name: 'customer',
   title: 'Customer',
   type: 'document',
+  icon: UserIcon,
   fields: [
     {
       name: 'name',
