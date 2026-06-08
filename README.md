@@ -98,16 +98,43 @@ npm run lint
 ## Project Structure
 
 ```
-hakoko/
-├── app/              # Next.js app directory
-│   ├── layout.tsx    # Root layout
-│   ├── page.tsx      # Home page
-│   └── globals.css   # Global styles
-├── public/           # Static assets
-├── package.json      # Dependencies
-├── next.config.ts    # Next.js configuration
-├── tsconfig.json     # TypeScript configuration
-└── biome.json        # Code styling configuration
+├── app
+│   ├── (admin)
+│   ├── (app)
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── studio
+│   │   └── [[...tool]]
+│   │       └── page.tsx
+│   ├── favicon.ico
+│   ├── globals.css
+│   ├── globals.d.ts
+│   └── layout.tsx
+├── components
+│   └── ui
+├── lib
+│   └── utils.ts
+├── public
+├── sanity
+│   ├── lib
+│   ├── queries
+│   ├── schemaTypes
+│   ├── env.ts
+│   └── structure.ts
+├── .gitignore
+├── README.md
+├── biome.json
+├── components.json
+├── css.d.ts
+├── next.config.ts
+├── package-lock.json
+├── package.json
+├── postcss.config.mjs
+├── proxy.ts
+├── sample-data.ndjson
+├── sanity.cli.ts
+├── sanity.config.ts
+└── tsconfig.json
 ```
 
 ## Contributing

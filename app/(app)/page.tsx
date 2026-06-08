@@ -1,6 +1,12 @@
-import Image from 'next/image';
+import { sanityFetch } from '@/sanity/lib/live';
+import { ALL_CATEGORIES_QUERY } from '@/sanity/queries/categories';
 
-export default function Home() {
+export default async function Home() {
+  // fetch categories for filter sidebar
+  const { data: categories } = await sanityFetch({
+    query: ALL_CATEGORIES_QUERY,
+  });
+
   return (
     <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
       {/* Feature Products Carousel */}
@@ -10,8 +16,6 @@ export default function Home() {
       {/* Product Categories */}
 
       {/* Featured Products Section */}
-
-      <h1>Welcome to Our Store</h1>
     </div>
   );
 }
